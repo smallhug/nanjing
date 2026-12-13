@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>南京攻略 · 地图</title>
+  </head>
+  <body>
+    <div id="map"></div>
+    <button id="label-switch" class="pill-switch" type="button" aria-pressed="false">
+      <span>矢量注记</span>
+      <span class="pill-switch__track"><span class="pill-switch__knob"></span></span>
+    </button>
+    <aside id="plan-panel">
+      <nav class="plan-tabs" id="plan-tabs" aria-label="行程切换"></nav>
+      <div class="plan-body" id="plan-body"></div>
+    </aside>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

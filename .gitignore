@@ -1,0 +1,4 @@
+node_modules
+dist
+*.local
+.trae-html-share-packages/
